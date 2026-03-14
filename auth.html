@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login / Register • PowerPuff Gym</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+
+    <header class="nav">
+        <div class="container nav-inner">
+            <a class="brand" href="./index.html">
+                <img src="./assets/logo.png" alt="PowerPuff Gym logo">
+                <div>
+                    <b>PowerPuff Gym</b><br>
+                    <small class="brand-sub">Access your account</small>
+                </div>
+            </a>
+
+            <nav class="nav-links">
+                <a href="./index.html">Home</a>
+                <a href="./contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-cta">
+                <a class="btn" href="./index.html">Back</a>
+            </div>
+
+            <button class="menu-btn" type="button" aria-label="Open menu">
+                <i class="ti ti-menu-2" aria-hidden="true"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="auth-wrap">
+        <section class="auth-card">
+            <div class="auth-left">
+                <span class="badge">Welcome</span>
+                <h2>Welcome back!</h2>
+                <p>
+                    Sign in to manage your membership, track your progress, and keep your training consistent.
+                    If you’re new — create an account in seconds.
+                </p>
+
+                <div class="badge-row">
+                    <span class="badge">
+                        <i class="ti ti-flame" aria-hidden="true"></i> Motivation
+                    </span>
+
+                    <span class="badge">
+                        <i class="ti ti-barbell" aria-hidden="true"></i> Strength
+                    </span>
+
+                    <span class="badge">
+                        <i class="ti ti-bolt" aria-hidden="true"></i> Energy
+                    </span>
+                </div>
+            </div>
+
+            <div class="auth-right">
+                <input class="tab-toggle" type="radio" name="authTab" id="tab-login" checked>
+                <input class="tab-toggle" type="radio" name="authTab" id="tab-register">
+
+                <div class="tabs">
+                    <label for="tab-login">Login</label>
+                    <label for="tab-register">Register</label>
+                </div>
+
+                <div class="tab-panels">
+
+                    <!-- Login -->
+                    <div class="panel" id="panel-login">
+                        <form class="form" action="#" method="post">
+                            <div class="field">
+                                <label for="loginEmail">Email</label>
+                                <input class="input" id="loginEmail" type="email" placeholder="you@email.com" required>
+                            </div>
+
+                            <div class="field">
+                                <label for="loginPass">Password</label>
+                                <input class="input" id="loginPass" type="password" placeholder="••••••••" required>
+                            </div>
+
+                            <div class="row auth-row">
+                                <label class="remember">
+                                    <input type="checkbox"> Remember me
+                                </label>
+
+                                <a class="text-link forgot-link" href="./forgot-password.html">
+                                    <i class="ti ti-lock-question" aria-hidden="true"></i>
+                                    Forgot password?
+                                </a>
+                            </div>
+
+                            <button class="btn btn-primary" type="submit">Sign In</button>
+
+                            <p class="hint">
+                                Don’t have an account?
+                                <label for="tab-register" class="text-link tab-link">Create one</label>
+                            </p>
+                        </form>
+                    </div>
+
+                    <!-- Register -->
+                    <div class="panel" id="panel-register">
+                        <form class="form" action="#" method="post">
+                            <div class="field">
+                                <label for="regName">Full name</label>
+                                <input class="input" id="regName" type="text" placeholder="Medjani Malak" required>
+                            </div>
+
+                            <div class="field">
+                                <label for="regEmail">Email</label>
+                                <input class="input" id="regEmail" type="email" placeholder="you@email.com" required>
+                            </div>
+
+                            <div class="field">
+                                <label for="regPass">Password</label>
+                                <input class="input" id="regPass" type="password" placeholder="Create a strong password"
+                                    required>
+                            </div>
+
+                            <div class="field">
+                                <label for="regPass2">Confirm password</label>
+                                <input class="input" id="regPass2" type="password" placeholder="Repeat password"
+                                    required>
+                            </div>
+
+                            <button class="btn btn-primary" type="submit">Create Account</button>
+
+                            <p class="hint">
+                                Already have an account?
+                                <label for="tab-login" class="text-link tab-link">Login</label>
+                            </p>
+                        </form>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid footer-links">
+
+            <div>
+                <div class="brand footer-brand">
+                    <img src="./assets/logo.png" alt="PowerPuff Gym logo">
+                    <div>
+                        <b>PowerPuff Gym</b><br>
+                        <small class="text-muted-2">Train • Sweat • Glow</small>
+                    </div>
+                </div>
+                <small class="text-muted-2">© 2026 PowerPuff Gym. All rights
+                    reserved.</small>
+            </div>
+
+            <div>
+                <b>Quick Links</b><br>
+                <small><i class="ti ti-home" aria-hidden="true"></i> <a href="./index.html">Home</a></small><br>
+                <small><i class="ti ti-login" aria-hidden="true"></i> <a href="./auth.html">Login /
+                        Register</a></small><br>
+                <small><i class="ti ti-mail" aria-hidden="true"></i> <a href="./contact.html">Contact</a></small>
+            </div>
+
+            <div>
+                <b>Contact</b><br>
+                <small><i class="ti ti-phone" aria-hidden="true"></i> +213 555 123 456</small><br>
+                <small><i class="ti ti-mail" aria-hidden="true"></i> contact@powerpuffgym.com</small><br>
+                <small><i class="ti ti-map-pin" aria-hidden="true"></i> Ali Mendjeli, Constantine</small>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>
